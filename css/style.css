@@ -1,0 +1,703 @@
+body{
+    background-color: white;
+    margin: 0;
+}
+
+body > header{
+    background: linear-gradient(45deg, rgb(72, 94, 155), white); 
+    color: black;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 30px 0px;
+    margin: 0% 0%;
+}
+
+/*
+*
+*
+* Riquadro Le Mie Prenotazioni
+*
+*
+*/
+
+.prenotazione-body{
+    margin-left: 5px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.prenotazione-campo{
+    margin-right: 5px;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.data-creazione {
+            text-align: right;
+            color: #999;
+            font-size: 1.50em;
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px solid #f0f0f0;
+        }
+
+.info {
+    text-decoration: none;
+    color:black;
+}
+
+nav{
+    margin: 0% 0%;
+}
+
+
+nav ul, aside ul{
+    margin: 0% 0%;
+    list-style: none;
+    background: linear-gradient(45deg, white, rgb(72, 94, 155)); 
+}
+
+nav ul li{
+    display: inline-block;
+    width: 25%;
+    text-align: center;
+    margin-top: 10px;
+    margin-right: -4px;
+}
+
+nav ul li a{
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    padding: 5px 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    text-decoration: none;
+}
+
+
+section > div > div > h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   color: black;   
+}
+
+section > div > div{
+    margin-top: 50px;
+    text-align: center;
+}
+
+section > div > div > div > div > div > img {
+    width: 300px;
+    height: 300%;
+}
+
+footer{
+    background: linear-gradient(45deg, rgb(72, 94, 155), white); 
+    color: black;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 10px 10px;
+}
+
+footer > div > div > div {
+    text-align: left;
+}
+
+/* 
+*
+*
+* Card dashboard 
+*
+*
+*/       
+
+/* il contenitore */
+.feature-card {
+    border: none;
+    border-radius: 20px;
+    /* ombra in alto */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    height: 110%;
+    overflow: hidden;
+    background-color: rgb(72, 94, 155);
+}
+
+.feature-card-login {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: rgb(72, 94, 155);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+
+.section-header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+.section-header h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.main-header h2{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.container{
+    max-width: 1200px; 
+    margin: 50px auto; 
+    padding: 0 15px;
+}
+
+.container-recensioni{
+    max-width: 1200px; 
+    margin: 50px auto; 
+    padding: 10px 5px;
+    background-color: rgb(134, 131, 131);
+    border: none;
+    border-radius: 20px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.row2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15rem;
+}
+
+.col-4 {
+    flex: 0 0 calc(33.333% - 1rem);
+}
+
+.login{
+    padding: 200px 200px;
+}
+
+form ul{
+    list-style: none;
+    width: 80%;
+    text-align: center;
+    margin-left: 7%;
+}
+
+form ul li{
+    margin-bottom: 30px;
+}
+
+form ul li:last-child{
+    text-align: center;
+}
+
+.recensioni-card{
+    font-size: 50px;
+}
+
+.recensioni-card-stars{
+    font-size: 30px;
+}
+
+.star-rating {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    font-size: 2.5em;
+    gap: 5px;
+}
+
+/* 
+    RECENSIONI UTENTE
+*/
+
+.commento{
+    display: block; 
+    margin-top: 20px;
+}
+
+.recensioni-label{
+    display: block; 
+    margin-bottom: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+textarea{
+    width: 100%; 
+    max-width: 600px; 
+    padding: 10px; 
+    font-size: 14px; 
+    resize: vertical;
+    border: none;
+    border-radius: 20px;
+}
+
+.star-rating input[type="radio"] {
+    display: none;
+}
+
+.star-rating label {
+    color: #ddd;
+    cursor: pointer;
+    transition: color 0.2s;
+    user-select: none;
+}
+
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #b57105;
+}
+
+.star-rating input[type="radio"]:checked ~ label {
+    color: #b57105;
+}
+
+/* 
+*
+*
+* CSS Prenotazione Campi
+*
+*
+*/
+
+.calendario-container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        
+        .mese-titolo {
+            text-align: center;
+            font-size: 1.5em;
+            margin: 30px 0 20px 0;
+            color: #333;
+        }
+        
+        .calendario-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+        
+        .giorno-header {
+            text-align: center;
+            font-weight: bold;
+            padding: 10px;
+            background-color: rgb(72, 94, 155);
+            color: white;
+            border-radius: 5px;
+        }
+        
+        .giorno-btn {
+            padding: 15px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        
+        .giorno-btn:hover {
+            background-color: #2980b9;
+        }
+        
+        .giorno-btn.passato {
+            background-color: #95a5a6;
+            cursor: not-allowed;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 10% auto;
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 500px;
+        }
+        
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .close:hover {
+            color: #000;
+        }
+        
+        .turno-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .turno-btn:hover {
+            background-color: #229954;
+        }
+        
+        .messaggio {
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 600px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        
+        .messaggio.successo {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .messaggio.errore {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+/*
+*
+*
+* Cancellazione Prenotazione
+*
+*
+*/
+.btn-cancella {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        
+        .btn-cancella:hover {
+            background-color: #c0392b;
+        }
+        
+        .messaggio {
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 800px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        
+        .messaggio.successo {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .messaggio.errore {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .modal-conferma {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+        
+        .modal-conferma-content {
+            background-color: white;
+            margin: 15% auto;
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 400px;
+            text-align: center;
+        }
+        
+        .modal-conferma-buttons {
+            margin-top: 20px;
+        }
+        
+        .btn-conferma {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 0 5px;
+            font-size: 1em;
+        }
+        
+        .btn-annulla {
+            background-color: #95a5a6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 0 5px;
+            font-size: 1em;
+        }
+
+
+        /* PRENOTAZIONI ADMIN */
+        .prenotazioni-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .prenotazione-card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .prenotazione-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .utente-info {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .data-prenotazione {
+            font-size: 1em;
+            color: #666;
+        }
+
+        .prenotazione-dettagli {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .dettaglio-item {
+            padding: 10px;
+            background: #f9f9f9;
+            border-radius: 4px;
+        }
+
+        .dettaglio-label {
+            font-weight: bold;
+            color: #555;
+            font-size: 0.9em;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .dettaglio-valore {
+            color: #333;
+            font-size: 1em;
+        }
+
+        .stato-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+
+        .stato-confermata {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .stato-cancellata {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+
+        .stato-completata {
+            background-color: #d1ecf1;
+            color: #0c5460;
+        }
+
+        .nessuna-prenotazione {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 8px;
+            color: #666;
+        }
+
+        .filtri-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .filtro-input {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1em;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .totale-prenotazioni {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+            color: #333;
+        }
+
+        .btn-cancella-admin {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.95em;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin-top: 15px;
+        }
+
+        .btn-cancella-admin:hover {
+            background-color: #c82333;
+        }
+
+        .messaggio {
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .messaggio.successo {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .messaggio.errore {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .modal-conferma {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .modal-conferma-content {
+            background-color: white;
+            margin: 15% auto;
+            padding: 30px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .modal-conferma h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .modal-conferma-buttons {
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        .btn-conferma {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-right: 10px;
+        }
+
+        .btn-conferma:hover {
+            background-color: #c82333;
+        }
+
+        .btn-annulla {
+            background-color: #6c757d;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+
+        .btn-annulla:hover {
+            background-color: #5a6268;
+        } 
